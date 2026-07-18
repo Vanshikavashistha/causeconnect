@@ -4,9 +4,6 @@
 
 ---
 
-## 🚀 Live Demo
-
-🔗 [View Live Demo](https://cause-connect-b.netlify.app)
 
 ---
 
@@ -117,13 +114,4 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 ## 📄 License
 
 MIT License
-
-## 📬 Contact
-
-Made by Harsh Kumar Sharma
-#### 🌐 GitHub: [Click↗️](https://github.com/HarshVashishtha19)  
-#### 🔗 LinkedIn: [Click↗️](https://www.linkedin.com/in/harsh-kumar-sharma-8a32782ba/)
-
-### Let’s connect. Let’s create impact. Let’s CauseConnect.
-
 ---
